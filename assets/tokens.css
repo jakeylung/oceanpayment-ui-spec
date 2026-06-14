@@ -1,0 +1,118 @@
+/* ============================================
+   Oceanpayment Design Tokens — CSS Variables
+   Copy this file into your project's global CSS
+   ============================================ */
+
+:root {
+  /* ---- Primary ---- */
+  --op-color-primary: #02993B;
+  --op-color-primary-hover: #35AD62;
+  --op-color-primary-active: #028433;
+  --op-color-primary-light: #62BD75;
+  --op-color-primary-disabled: #CCEBD8;
+  --op-color-primary-bg: rgba(2, 153, 59, 0.08);
+  --op-color-primary-bg-hover: rgba(2, 153, 59, 0.15);
+  --op-color-primary-bg-light: #E1F3E8;
+  --op-color-primary-bg-lighter: #EBF7F0;
+  --op-color-primary-bg-lightest: #EFF7F1;
+  --op-color-primary-gradient-start: #03993C;
+  --op-color-primary-gradient-end: #34AD62;
+  --op-color-primary-accent: #079A3F;
+  --op-color-primary-tab-active: #28A745;
+  --op-color-primary-switch: #BADFC8;
+  --op-color-primary-caret: #98D5A6;
+  --op-color-primary-scrollbar-hover: #9FD6B8;
+  --op-color-primary-link: #32C770;
+
+  /* ---- Semantic ---- */
+  --op-color-success: #02993B;
+  --op-color-warning: #FF8C00;
+  --op-color-warning-hover: #FFAF4D;
+  --op-color-warning-disabled: #FFD199;
+  --op-color-error: #F73411;
+  --op-color-error-hover: #F9735B;
+  --op-color-error-disabled: #FCB2A5;
+  --op-color-error-disabled-alpha: rgba(247, 52, 17, 0.4);
+  --op-color-info: #497CE2;
+  --op-color-info-hover: #8BABED;
+  --op-color-info-disabled: #CDDBF7;
+
+  /* ---- Text ---- */
+  --op-text-primary: #222222;
+  --op-text-regular: #333333;
+  --op-text-regular-hover: #555555;
+  --op-text-secondary: #606266;
+  --op-text-secondary-hover: #86888D;
+  --op-text-secondary-disabled: #ADAFB2;
+  --op-text-tertiary: #A6A8A9;
+  --op-text-disabled: #DBDCDD;
+  --op-text-inverse: #FFFFFF;
+
+  /* ---- Background ---- */
+  --op-bg-base: #EDEFF3;
+  --op-bg-container: #FFFFFF;
+  --op-bg-elevated: #FFFFFF;
+  --op-bg-disabled: #F4F4F4;
+  --op-bg-disabled-gray: #F0F0F0;
+
+  /* ---- Border ---- */
+  --op-border-base: #D9D9D9;
+  --op-border-split: #EDEDED;
+
+  /* ---- Table ---- */
+  --op-table-header-bg: #F0F0F0;
+  --op-table-border: #F0F0F0;
+  --op-table-hover-bg: #F9F9F9;
+  --op-table-active-bg: #F5F5F5;
+  --op-table-stripe-bg: #FAFAFA;
+  --op-table-selected-bg: rgba(2, 153, 59, 0.06);
+
+  /* ---- Header ---- */
+  --op-header-overlay: rgba(255, 255, 255, 0.15);
+  --op-header-overlay-hover: rgba(255, 255, 255, 0.25);
+  --op-header-border: rgba(255, 255, 255, 0.3);
+
+  /* ---- Semantic Background ---- */
+  --op-color-error-bg: rgba(247, 52, 17, 0.08);
+  --op-color-warning-bg: rgba(255, 140, 0, 0.08);
+  --op-color-info-bg: rgba(73, 124, 226, 0.08);
+
+  /* ---- Shadow ---- */
+  --op-shadow-none: none;
+  --op-shadow-light: 2px 2px 10px rgba(0, 0, 0, 0.08);
+  --op-shadow-standard: 0 2px 6px rgba(0, 0, 0, 0.1);
+  --op-shadow-deep: -10px 0 20px rgba(0, 0, 0, 0.08);
+  --op-shadow-switch: 0 1px 3px rgba(0, 0, 0, 0.2);
+
+  /* ---- Focus Ring ---- */
+  --op-focus-ring: 0 0 0 2px rgba(2, 153, 59, 0.15);
+  --op-focus-ring-strong: 0 0 0 2px rgba(2, 153, 59, 0.3);
+
+  /* ---- Overlay ---- */
+  --op-overlay-backdrop: rgba(0, 0, 0, 0.45);
+  --op-overlay-white-15: rgba(255, 255, 255, 0.15);
+  --op-overlay-white-20: rgba(255, 255, 255, 0.2);
+  --op-overlay-white-25: rgba(255, 255, 255, 0.25);
+  --op-overlay-white-30: rgba(255, 255, 255, 0.3);
+
+  /* ---- Spinner ---- */
+  --op-spinner-track: rgba(255, 255, 255, 0.3);
+  --op-spinner-track-light: var(--op-border-base);
+  --op-spinner-active: var(--op-text-inverse);
+  --op-spinner-active-light: var(--op-color-primary);
+
+  /* ---- Animation ---- */
+  --op-duration-ultra: 100ms;
+  --op-duration-fast: 200ms;
+  --op-duration-standard: 300ms;
+  --op-duration-slow: 500ms;
+
+  /* ---- Responsive Breakpoints ---- */
+  /* NOTE: Cannot be used in @media rules (CSS spec limitation).
+     Provided for JS-based responsive logic via getComputedStyle(). */
+  --op-breakpoint-sm: 576px;
+  --op-breakpoint-md: 768px;
+  --op-breakpoint-lg: 992px;
+  --op-breakpoint-xl: 1200px;
+  --op-breakpoint-xxl: 1600px;
+}

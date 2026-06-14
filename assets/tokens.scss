@@ -1,0 +1,124 @@
+// ============================================
+// Oceanpayment Design Tokens — SCSS Variables
+// Import this file in your SCSS build pipeline
+// ============================================
+
+// ---- Spacing (4px grid) ----
+$spacing-base:    4px;
+$spacing-xxs:     4px;
+$spacing-xs:      8px;
+$spacing-sm:      16px;
+$spacing-md:      24px;
+$spacing-lg:      32px;
+$spacing-xl:      48px;
+
+// ---- Layout ----
+$layout-content-padding: 16px;
+$layout-card-padding:    16px;
+$layout-card-padding-elevated: 24px;
+$layout-card-gap:        16px;
+$layout-button-group-gap: 8px;
+$layout-query-to-table-gap: 24px;
+$layout-form-label-width: 80px;
+$layout-detail-label-width: 120px;
+$layout-action-bar-padding: 16px;
+$layout-action-bar-gap: 16px;
+
+// ---- Typography ----
+$font-size-base:  14px;
+$font-size-aux:   12px;
+$font-size-title-sm: 14px;
+$font-size-title-md: 16px;
+$font-size-title-lg: 20px;
+$font-size-number-lg: 24px;
+
+// ---- Component Size ----
+$component-height-sm: 24px;
+$component-height-base: 32px;
+$component-height-lg: 40px;
+$table-row-height: 48px;
+$table-header-height: 48px;
+$table-cell-padding-x: 16px;
+$table-sort-arrow-size: 8px;
+$table-action-separator-height: 16px;
+$table-action-gap: 8px;
+
+// ---- Border Radius ----
+$border-radius-base: 4px;
+
+// ---- Shadow ----
+// Use these SCSS variables or the corresponding CSS custom properties
+$shadow-none:   none;
+$shadow-light:  2px 2px 10px rgba(0, 0, 0, 0.08);
+$shadow-standard: 0 2px 6px rgba(0, 0, 0, 0.1);
+$shadow-deep:   -10px 0 20px rgba(0, 0, 0, 0.08);
+
+// ---- Z-index Scale ----
+// NEVER write arbitrary z-index values. Always use these variables.
+$z-index-normal:         1;
+$z-index-fixed-nav:      100;
+$z-index-dropdown:       1000;
+$z-index-tooltip:        1050;
+$z-index-modal:          1060;
+$z-index-message:        1070;
+$z-index-loading:        1080;
+
+// ---- Switch ----
+$switch-track-width:  44px;
+$switch-track-height: 22px;
+$switch-track-radius: 11px;
+$switch-knob-size:    18px;
+$switch-knob-offset:  2px;
+$switch-transition:   200ms ease-out;
+
+// ---- Card ----
+$card-title-height: 24px;
+$card-title-font-size: 16px;
+$card-title-font-weight: 600;
+$card-title-to-content-gap: 24px;
+
+// ---- Sidebar ----
+$sidebar-width-expanded:  240px;
+$sidebar-width-collapsed: 64px;
+$sidebar-padding:         12px;
+$sidebar-menu-item-height: 56px;
+
+// ---- Header ----
+$header-height: 56px;
+$header-z-index: 200;
+
+// ---- Footer ----
+$footer-height: 48px;
+$footer-text-padding: 15px;
+
+// ---- Animation ----
+$duration-ultra:  100ms;
+$duration-fast:   200ms;
+$duration-standard: 300ms;
+$duration-slow:   500ms;
+
+// ---- Breakpoints ----
+$breakpoint-xs:  0;
+$breakpoint-sm:  576px;
+$breakpoint-md:  768px;
+$breakpoint-lg:  992px;
+$breakpoint-xl:  1200px;
+$breakpoint-xxl: 1600px;
+
+// ---- Composite: Focus Ring ----
+$focus-ring:         0 0 0 2px rgba(2, 153, 59, 0.15);
+$focus-ring-strong:  0 0 0 2px rgba(2, 153, 59, 0.3);
+
+// ---- Composite: Overlay ----
+$overlay-backdrop:    rgba(0, 0, 0, 0.45);
+$overlay-white-15:    rgba(255, 255, 255, 0.15);
+$overlay-white-20:    rgba(255, 255, 255, 0.2);
+$overlay-white-25:    rgba(255, 255, 255, 0.25);
+$overlay-white-30:    rgba(255, 255, 255, 0.3);
+
+// ---- Composite: Spinner ----
+$spinner-track-on-color:  rgba(255, 255, 255, 0.3);
+$spinner-active-on-color: #FFFFFF;
+
+// ---- Composite: Switch Shadow ----
+$shadow-switch: 0 1px 3px rgba(0, 0, 0, 0.2);
